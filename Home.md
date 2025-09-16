@@ -2,9 +2,31 @@
 
 Welcome to my macOS dotfiles. This repository contains my personal configuration for creating a highly productive and aesthetic development environment, managed with **GNU Stow**.
 
-The setup is built around a tiling window manager, a customized Zsh shell, and modern, fast applications.
+The setup is built around a tiling window manager, a customized Zsh shell, and modern, terminal-centric applications.
 
-## Core Components
+- [A Glimpse of the Setup]()
+- [Navigation](https://github.com/robsteriam/dotfiles-public/wiki/Home/_edit#navigation)
+  - [Installation Guide](https://github.com/robsteriam/dotfiles-public/wiki/Installation-Guide)
+  - [Software & Tools](https://github.com/robsteriam/dotfiles-public/wiki/Software-%26-Tools)
+  - [Keybindings & Shortcuts](https://github.com/robsteriam/dotfiles-public/wiki/Keybindings-%26-Shortcuts)
+  - [Customization](https://github.com/robsteriam/dotfiles-public/wiki/Customization)
+- [Application Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Home/_edit#application-configurations)
+  - [System & Shell](https://github.com/robsteriam/dotfiles-public/wiki#system--shell)
+    - [ZSH Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Zsh-Configuration)
+    - [Terminal Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Terminal-Configuration)
+  - [macOS Environment](https://github.com/robsteriam/dotfiles-public/wiki#macos-environment)
+    - [Window Management (Aerospace)](https://github.com/robsteriam/dotfiles-public/wiki/Window-Management)
+    - [Status Bar (Sketchybar)](https://github.com/robsteriam/dotfiles-public/wiki/Status-Bar)
+  - [Applications](https://github.com/robsteriam/dotfiles-public/wiki#applications)
+    - [Tmux Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Tmux-Configuration)
+
+## A Glimpse of the Setup
+### Primary Screen
+![Primary Screen](https://github.com/robsteriam/dotfiles-public/blob/main/primary-horizontal-monitor.png)
+
+### Secondary Screen
+![Secondary Screen](https://github.com/robsteriam/dotfiles-public/blob/main/second-vertical-monitor.png)
+
 
 The main goal of this setup is to minimize the need for a mouse by leveraging a tiling window manager and powerful, terminal-based applications. The key components are:
 
@@ -31,14 +53,14 @@ To get started, please explore the other pages in this wiki:
 
 ### **System & Shell**
 
-* [Zsh Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Zsh-Configuration)
+* [ZSH Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Zsh-Configuration)
 * [Terminal Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Terminal-Configuration)
 
 ---
 
 ### **macOS Environment**
 
-* [Window Management (Aerospace & skhd)](https://github.com/robsteriam/dotfiles-public/wiki/Window-Management)
+* [Window Management (Aerospace)](https://github.com/robsteriam/dotfiles-public/wiki/Window-Management)
 * [Status Bar (Sketchybar)](https://github.com/robsteriam/dotfiles-public/wiki/Status-Bar)
 
 ---
