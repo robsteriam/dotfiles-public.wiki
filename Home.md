@@ -27,6 +27,7 @@ To get started, please explore the other pages in this wiki:
 - **[[Customization]]**: A guide on how to fork this repository and adapt the configurations to your needs.
 
 ---
+## Application Configurations
 
 ### **System & Shell**
 
