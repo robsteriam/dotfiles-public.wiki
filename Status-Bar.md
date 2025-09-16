@@ -1,1 +1,1 @@
-#Placeholder for Sketchybar
+# Placeholder for Sketchybar
