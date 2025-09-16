@@ -35,7 +35,7 @@ The setup is built around a tiling window manager, a customized Zsh shell, and m
 The main goal of this setup is to minimize the need for a mouse by leveraging a tiling window manager and powerful, terminal-based applications. The key components are:
 
 * **Window Manager**: **[Aerospace](https://github.com/nikitabobko/AeroSpace)** (tiling WM) for automatic tiling window management.
-* **Status Bar**: **[Sketchybar](https://github.com/FelixKratz/SketchyBar)** for a highly customizable and aesthetically pleasing status bar that integrates with Aerospace.
+* **Status Bar**: **[SketchyBar Lua](https://github.com/FelixKratz/SbarLua)** for a highly customizable and aesthetically pleasing status bar that integrates with Aerospace.
 * **Shell**: **[Zsh](https://www.zsh.org/)** as the interactive shell with **Starship** for the prompt.
 * **Terminal**: **Ghostty** and **Kitty**.
 * **Editor**: **[Neovim](https://neovim.io/)** with the **[LazyVim](https://www.lazyvim.org/)** distribution for a modern, feature-rich editing experience out-of-the-box.
@@ -65,7 +65,7 @@ To get started, please explore the other pages in this wiki:
 ### **macOS Environment**
 
 * [Window Management (Aerospace)](https://github.com/robsteriam/dotfiles-public/wiki/Window-Management)
-* [Status Bar (Sketchybar)](https://github.com/robsteriam/dotfiles-public/wiki/Status-Bar)
+* [Status Bar (SketchyBar LUA)](https://github.com/robsteriam/dotfiles-public/wiki/Status-Bar)
 
 ---
 
