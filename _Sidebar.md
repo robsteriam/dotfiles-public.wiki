@@ -9,6 +9,6 @@
 ### Application Details
 * **[[Zsh Configuration]]**
 * **[[Terminal Configuration]]**
-* **[[Window Management (Aerospace)]]**
+* **[[Window Management]]**
 * **[[Status Bar (Sketchybar)]]**
 * **[[Tmux Configuration]]**
