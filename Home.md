@@ -7,12 +7,12 @@ The setup is built around a tiling window manager, a customized Zsh shell, and m
 ## Table of Contents
 
 - [A Glimpse of the Setup]()
-- [Navigation](https://github.com/robsteriam/dotfiles-public/wiki/Home/_edit#navigation)
+- [Navigation](https://github.com/robsteriam/dotfiles-public/wiki#navigation)
   - [Installation Guide](https://github.com/robsteriam/dotfiles-public/wiki/Installation-Guide)
   - [Software & Tools](https://github.com/robsteriam/dotfiles-public/wiki/Software-%26-Tools)
   - [Keybindings & Shortcuts](https://github.com/robsteriam/dotfiles-public/wiki/Keybindings-%26-Shortcuts)
   - [Customization](https://github.com/robsteriam/dotfiles-public/wiki/Customization)
-- [Application Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Home/_edit#application-configurations)
+- [Application Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Home/#application-configurations)
   - [System & Shell](https://github.com/robsteriam/dotfiles-public/wiki#system--shell)
     - [ZSH Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Zsh-Configuration)
     - [Terminal Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Terminal-Configuration)
