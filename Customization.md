@@ -8,7 +8,7 @@ First, you should **fork** this repository. This allows you to make changes and 
 
 ## Key Files to Edit
 
-### 1. Aerospace (`~/.config/aerospace/aerospace.toml`)
+### 1. Aerospace (`~/dotfiles/aerospace/aerospace.toml`)
 
 This is where most of the personalization happens.
 
@@ -24,13 +24,13 @@ This is where most of the personalization happens.
   - Run `aerospace list-apps` to find the `app-name` of your applications.
   - Change the regex patterns to automatically move your favorite apps to your desired workspaces.
 
-### 2. Sketchybar (`~/.config/sketchybar/sketchybarrc`)
+### 2. Sketchybar (`~/dotfiles/sketchybar/sketchybarrc`)
 
 - This file controls the entire appearance and logic of your status bar.
 - You can change colors, icons, fonts, and what system information is displayed (e.g., battery, time, WiFi).
 - Refer to the [Sketchybar documentation](https://felixkratz.github.io/SketchyBar/) for detailed guidance.
 
-### 3. Neovim (`~/.config/nvim/`)
+### 3. Neovim (`~/dotfiles/nvim/`)
 
 - **Adding a Plugin:** Create a new file in `lua/plugins/` (e.g., `lua/plugins/my-plugin.lua`) and add the plugin specification there. LazyVim will automatically load it.
 - **Changing Options:** You can modify the default LazyVim options by creating a file like `lua/config/options.lua`.
