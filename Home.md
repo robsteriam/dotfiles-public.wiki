@@ -2,7 +2,7 @@
 
 Welcome! This repository contains a set of personal configuration files (`dotfiles`) for creating a productive and keyboard-driven macOS environment. The setup is designed to be efficient, minimalist, and highly customized for development and daily use.
 
-### Core Philosophy
+## Core Philosophy
 
 The main goal of this setup is to minimize the need for a mouse by leveraging a tiling window manager and powerful, terminal-based applications. The key components are:
 
