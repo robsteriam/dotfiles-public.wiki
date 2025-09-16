@@ -1,5 +1,11 @@
 > [!NOTE]
-> 📝 Please bear with me! This wiki is actively being built. Some sections are still rough around the edges.
+> 🛠️ **Under Active Development**
+>
+> 💡 Heads up! This is a living document, meaning it's actively being updated.
+>
+> 🚧 You'll find a lot of complete information here, but some sections are still a work in progress and are subject to change.
+>
+> 📝 I appreciate your understanding and encourage you to check back often for the latest updates!
 
 # Welcome to my Dotfiles Wiki!
 
