@@ -25,3 +25,23 @@ To get started, please explore the other pages in this wiki:
 - **[[Software & Tools]]**: A detailed look at the key applications and how they are configured.
 - **[[Keybindings & Shortcuts]]**: A reference for all the essential keyboard shortcuts.
 - **[[Customization]]**: A guide on how to fork this repository and adapt the configurations to your needs.
+
+---
+
+### **System & Shell**
+
+* [Zsh Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Zsh-Configuration)
+* [Terminal Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Terminal-Configuration)
+
+---
+
+### **macOS Environment**
+
+* [Window Management (Aerospace & skhd)](https://github.com/robsteriam/dotfiles-public/wiki/Window-Management)
+* [Status Bar (Sketchybar)](https://github.com/robsteriam/dotfiles-public/wiki/Status-Bar)
+
+---
+
+### **Applications**
+
+* [Tmux Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Tmux-Configuration)
