@@ -1,15 +1,21 @@
 # Welcome to the Dotfiles Wiki!
 
-Welcome! This repository contains a set of personal configuration files (`dotfiles`) for creating a productive and keyboard-driven macOS environment. The setup is designed to be efficient, minimalist, and highly customized for development and daily use.
+Welcome to my macOS dotfiles. This repository contains my personal configuration for creating a highly productive and aesthetic development environment, managed with **GNU Stow**.
 
-## Core Philosophy
+The setup is built around a tiling window manager, a customized Zsh shell, and modern, fast applications.
+
+## Core Components
 
 The main goal of this setup is to minimize the need for a mouse by leveraging a tiling window manager and powerful, terminal-based applications. The key components are:
 
-- **Window Management:** **[Aerospace](https://github.com/nikitabobko/AeroSpace)** for automatic tiling window management.
-- **Terminal & Editor:** **[Neovim](https://neovim.io/)** with the **[LazyVim](https://www.lazyvim.org/)** distribution for a modern, feature-rich editing experience out-of-the-box.
-- **Status Bar:** **[Sketchybar](https://github.com/FelixKratz/SketchyBar)** for a highly customizable and aesthetically pleasing status bar that integrates with Aerospace.
-- **Shell:** **[Zsh](https://www.zsh.org/)** as the interactive shell, configured for speed and usability.
+* **Window Manager**: **[Aerospace](https://github.com/nikitabobko/AeroSpace)** (tiling WM) for automatic tiling window management.
+* **Status Bar**: **[Sketchybar](https://github.com/FelixKratz/SketchyBar)** for a highly customizable and aesthetically pleasing status bar that integrates with Aerospace.
+* **Shell**: **[Zsh](https://www.zsh.org/)** as the interactive shell with **Starship** for the prompt.
+* **Terminal**: **Ghostty** and **Kitty**.
+* **Editor**: **[Neovim](https://neovim.io/)** with the **[LazyVim](https://www.lazyvim.org/)** distribution for a modern, feature-rich editing experience out-of-the-box.
+* **Multiplexer**: **Tmux** with a Catppuccin theme.
+* **Package Manager**: **Homebrew** can install required apps via a `Brewfile`.
+
 
 ## Navigation
 
