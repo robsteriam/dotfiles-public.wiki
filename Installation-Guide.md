@@ -9,7 +9,7 @@ Follow these steps to get the dotfiles set up on your macOS system.
 
 ## Step 1: Clone the Repository
 
-First, clone the dotfiles into a directory on your machine. A common choice is `~/.dotfiles`.
+First, clone the dotfiles into the correct directory, `~/dotfiles`. The `stow` commands below assume this specific location.
 
 ```bash
-git clone [https://github.com/robsteriam/dotfiles-public.git](https://github.com/robsteriam/dotfiles-public.git) ~/.dotfiles
+git clone [https://github.com/robsteriam/dotfiles-public.git](https://github.com/robsteriam/dotfiles-public.git) ~/dotfiles
