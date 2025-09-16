@@ -1,3 +1,6 @@
+> [!NOTE]
+> 📝 Please bear with me! This wiki is actively being built. Some sections are still rough around the edges.
+
 # Welcome to my Dotfiles Wiki!
 
 Welcome to my macOS dotfiles. This repository contains my personal configuration for creating a highly productive and aesthetic development environment, managed with **GNU Stow**.
