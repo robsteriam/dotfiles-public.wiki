@@ -4,6 +4,8 @@ Welcome to my macOS dotfiles. This repository contains my personal configuration
 
 The setup is built around a tiling window manager, a customized Zsh shell, and modern, terminal-centric applications.
 
+## Table of Contents
+
 - [A Glimpse of the Setup]()
 - [Navigation](https://github.com/robsteriam/dotfiles-public/wiki/Home/_edit#navigation)
   - [Installation Guide](https://github.com/robsteriam/dotfiles-public/wiki/Installation-Guide)
