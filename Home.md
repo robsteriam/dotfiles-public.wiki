@@ -30,7 +30,7 @@ The setup is built around a tiling window manager, a customized Zsh shell, and m
 ### Secondary Screen - 24" Vertical
 ![Secondary Screen](https://github.com/robsteriam/dotfiles-public/blob/main/second-vertical-monitor.png)
 
-### Purpose
+## Purpose
 
 The main goal of this setup is to minimize the need for a mouse by leveraging a tiling window manager and powerful, terminal-based applications. The key components are:
 
