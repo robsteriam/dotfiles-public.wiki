@@ -7,6 +7,7 @@ The setup is built around a tiling window manager, a customized Zsh shell, and m
 ## Table of Contents
 
 - [A Glimpse of the Setup]()
+- [Purpose](https://github.com/robsteriam/dotfiles-public/wiki#purpose)
 - [Navigation](https://github.com/robsteriam/dotfiles-public/wiki#navigation)
   - [Installation Guide](https://github.com/robsteriam/dotfiles-public/wiki/Installation-Guide)
   - [Software & Tools](https://github.com/robsteriam/dotfiles-public/wiki/Software-%26-Tools)
@@ -23,12 +24,13 @@ The setup is built around a tiling window manager, a customized Zsh shell, and m
     - [Tmux Configuration](https://github.com/robsteriam/dotfiles-public/wiki/Tmux-Configuration)
 
 ## A Glimpse of the Setup
-### Primary Screen
+### Primary Screen - 49" Ultra-wide
 ![Primary Screen](https://github.com/robsteriam/dotfiles-public/blob/main/primary-horizontal-monitor.png)
 
-### Secondary Screen
+### Secondary Screen - 24" Vertical
 ![Secondary Screen](https://github.com/robsteriam/dotfiles-public/blob/main/second-vertical-monitor.png)
 
+### Purpose
 
 The main goal of this setup is to minimize the need for a mouse by leveraging a tiling window manager and powerful, terminal-based applications. The key components are:
 
