@@ -6,7 +6,7 @@ This section provides an overview of the main software components and how they a
 
 Aerospace is the tiling window manager that automatically organizes windows into layouts without overlapping.
 
-- **Configuration File:** `~/.config/aerospace/aerospace.toml`
+- **Configuration File:** `~/dotfiles/aerospace/aerospace.toml`
 - **Key Features:**
     - **Workspaces:** Pre-defined workspaces (1-9, A-D) for organizing applications.
     - **App Rules:** Automatic assignment of applications to specific workspaces (e.g., all development tools open on Workspace 'A').
@@ -17,7 +17,7 @@ Aerospace is the tiling window manager that automatically organizes windows into
 
 This setup uses Neovim with the LazyVim distribution, which provides a sensible, pre-configured environment that is easy to extend.
 
-- **Configuration Directory:** `~/.config/nvim/`
+- **Configuration Directory:** `~/dotfiles/nvim/`
 - **Key Features:**
     - **Plugin Management:** Handled by `lazy.nvim`. Custom plugins can be added in `lua/plugins/`.
     - **TODO Highlighting:** The `todo-comments.nvim` plugin is configured to highlight `TODO`, `NOTE`, and `FIXME` comments in `.toml` files and others.
@@ -27,7 +27,7 @@ This setup uses Neovim with the LazyVim distribution, which provides a sensible,
 
 Sketchybar provides the top status bar and is deeply integrated with Aerospace.
 
-- **Configuration File:** `~/.config/sketchybar/sketchybarrc`
+- **Configuration File:** `~/dotfiles/sketchybar/sketchybarrc`
 - **Key Features:**
     - **Workspace Indicator:** Dynamically shows the current and visible Aerospace workspaces.
     - **Customizable:** The look, feel, and information displayed can be heavily customized in the config file.
