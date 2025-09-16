@@ -1,8 +1,3 @@
----
-
-### Page 3: `Software & Tools.md`
-
-```markdown
 # Software & Tools
 
 This section provides an overview of the main software components and how they are configured.
